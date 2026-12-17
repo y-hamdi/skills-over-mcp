@@ -1,0 +1,4 @@
+{
+  "S1001": {"company": "Helios Analytics", "start_date": "2027-02-01", "end_date": "2027-05-24", "stage": "awaiting_company_signature", "signatures": {"student": true, "company_supervisor": false, "academic_supervisor": true, "office_director": false}},
+  "S1003": {"company": "Nova Bank", "start_date": "2027-03-01", "end_date": "2027-06-30", "stage": "draft", "signatures": {"student": false, "company_supervisor": false, "academic_supervisor": false, "office_director": false}}
+}

@@ -1,0 +1,5 @@
+{
+  "Helios Analytics": {"framework_agreement": "active", "valid_until": "2027-06-30", "processes_personal_data": true},
+  "BlueDune Logistics": {"framework_agreement": "none", "valid_until": null, "processes_personal_data": false},
+  "Nova Bank": {"framework_agreement": "expired", "valid_until": "2026-09-30", "processes_personal_data": true}
+}

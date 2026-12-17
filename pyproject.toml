@@ -1,0 +1,17 @@
+[project]
+name = "skills-over-mcp"
+version = "0.1.0"
+description = "MCP server that ships its tools and versioned agent skills together (MCP Skills extension, SEP-2640)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp==4.2.6",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+# The notebook is the original course submission, kept as-is.
+extend-exclude = ["notebook"]

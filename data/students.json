@@ -1,0 +1,5 @@
+{
+  "S1001": {"name": "Amira Ben Salah", "program": "BSc Data Science", "year": 3, "credits_earned": 96, "academic_supervisor": "Dr. Mansour"},
+  "S1002": {"name": "Karim Trabelsi", "program": "BSc Data Science", "year": 2, "credits_earned": 58, "academic_supervisor": "Dr. Mansour"},
+  "S1003": {"name": "Lina Gharbi", "program": "MSc Data Science and AI", "year": 1, "credits_earned": 30, "academic_supervisor": "Dr. Haddad"}
+}

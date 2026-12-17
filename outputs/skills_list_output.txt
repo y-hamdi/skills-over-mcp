@@ -1,0 +1,17 @@
+TOOLS: ['get_student_record', 'get_company_status', 'get_agreement_status', 'compute_submission_deadline']
+
+skills/list ->
+  skill://internship-agreement/SKILL.md
+    name: internship-agreement   version: 1.0.0
+    description: Check a student's eligibility and prepare their internship agreement under the current Northgat...
+    file: SKILL.md                   sha256:838f2ddbc348fff0...  1672 bytes
+    file: agreement-checklist.md     sha256:4273fd4e2cdfae86...  751 bytes
+  skill://internship-report-review/SKILL.md
+    name: internship-report-review   version: 1.0.0
+    description: Review a student's final internship report against the current Northgate template and deadline ...
+    file: SKILL.md                   sha256:4abe4bc4fe088594...  784 bytes
+    file: report-template.md         sha256:758387f85e02c876...  414 bytes
+
+resources/read skill://internship-agreement/SKILL.md -> ['SKILL.md', 'agreement-checklist.md']
+
+tool call -> {'start_date': '2027-02-01', 'working_days': 15, 'submit_by': '2027-01-11'}
